@@ -14,3 +14,4 @@ Bertil surfar in på tranans hemsida. Han klicka på “meny” och får då se 
 Scenario 3: Bertil vet vart närmaste Tranan ligger men han under helgen ska han till ett annat gym och behöver därför veta om det finns andra Tranan restauranger i närheten. Han anväder då sidan som visar alla Tranan restauranger i närheten av en adress han har nämt.
 
 ![](https://github.com/itgsod-daniel-wallen/Hemsideprojekt-1/blob/master/misc/mockup.png)
+![](https://github.com/itgsod-daniel-wallen/Hemsideprojekt-1/blob/master/misc/Flo%CC%88desschema.png)
