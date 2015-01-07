@@ -17,3 +17,8 @@ Scenario 3: Bertil vet vart närmaste Tranan ligger men han under helgen ska han
 Det här är då min mockup + C.R.A.P bild. Jag har använt kontrast på de saker jag tyckte var viktigast på sidan (Loggan och knappar och kategori rubriker och där man skriver in sin adress) eftersom kontrast skapar uppmärksamhet så tyckte jag att det var viktigast att användaren ser just dom grejerna. Bold har jag använt av samma anledning (ger mindre uppmärksamhet än kontrast). Proximity har jag använt i menyn för att kattigorisera rätterna för att användaren ska kunna mer bekvämt navigera sig på sidan. Alignment för att användaren ska kunna mer bekvämt navigera sig på sidan och för att det inte ska se fult ut.
 ![](https://github.com/itgsod-daniel-wallen/Hemsideprojekt-1/blob/master/misc/Flo%CC%88desschema.png)
 Flödesschema som är spegelvänt
+
+Elias, Olof: Kundbeskrivningen var väldigt utförlig, och scenariosen kändes väldigt verkliga, dock vart personasen lite oseriösa ibland och kändes larviga. Men Daniel ändrade det och då kändes allting bra. Mockupen var ibland lite för noggrant gjort kändes det, och det känns som att det skulle kunnat gå att göra på ett effektivare sätt. Men själva mockupen var dock väldigt bra ändå.
+
+ 
+Alex, William:
