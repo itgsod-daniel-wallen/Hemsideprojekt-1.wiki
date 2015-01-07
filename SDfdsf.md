@@ -21,4 +21,4 @@ Flödesschema som är spegelvänt
 Elias, Olof: Kundbeskrivningen var väldigt utförlig, och scenariosen kändes väldigt verkliga, dock vart personasen lite oseriösa ibland och kändes larviga. Men Daniel ändrade det och då kändes allting bra. Mockupen var ibland lite för noggrant gjort kändes det, och det känns som att det skulle kunnat gå att göra på ett effektivare sätt. Men själva mockupen var dock väldigt bra ändå.
 
  
-Alex, William:
+Alex, William: Kundbeskrivningen var bra och scenariosen var verklighetstrogna, dock var vissa personas lite slarvigt gjorda. Mockupen var ibland lite för noggrant gjort kändes det och det känns som att det skulle kunna g att göra det på ett bättre sätt.
